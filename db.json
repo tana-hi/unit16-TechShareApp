@@ -1,0 +1,40 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "React Hooksの完全理解",
+      "content": "## useStateとは\n状態を管理するためのフックです。\n\n## useEffectとは\n副作用を扱うためのフックです。API通信などで使います。",
+      "author": "Tech Taro",
+      "createdAt": "2026-05-14"
+    },
+    {
+      "id": "2",
+      "title": "HTMLとCSSでシンプルなカードUIを作る",
+      "content": "## カードUIの作り方\nFlexboxを使うとレイアウトを組みやすくなります。",
+      "author": "Front Engineer",
+      "createdAt": "2026-12-18"
+    },
+    {
+      "title": "Gitの基本操作まとめ",
+      "content": "## git statusとは\n\n作業ツリーやステージングの変更状況を確認するコマンドです。\n\n## git commitとは\n\n変更内容を履歴として保存するためのコマンドです。\n",
+      "author": "Tech Taro",
+      "createdAt": "2026-12-19",
+      "id": "Brrf6v13mBo"
+    },
+    {
+      "title": "あいうえお",
+      "content": "## かきくけこ\n\nさしすせそ\n",
+      "author": "Tech Taro",
+      "createdAt": "2026-12-19",
+      "id": "aT8AMRmKv0Y"
+    },
+    {
+      "title": "ABCDE",
+      "content": "## FGHIJ\nKLMNOP",
+      "author": "Tech Taro",
+      "createdAt": "2026-12-19",
+      "id": "G6_w0NF0w9g"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
